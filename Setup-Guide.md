@@ -1,9 +1,6 @@
-# FX-Combiner Documentation
+# FX-Combiner Setup Guide
 > :warning: **Forex trading involves risk and FX combiner team is not responsible for any losses suffered due to the product. We
 accept no liability for its use. This is a setup guide to help you test your strategy.**
-
-## Contact Details
-Telegram Community: t.me/fxcombiner
 
 ## Compatibilty
 FX Combiner currently is compatible with MT4 only.
