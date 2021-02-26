@@ -1,3 +1,10 @@
 Welcome to the fx-combiner-documentation wiki!
 
+# Introduction
+FX-Combiner is an MetaTrader 4 (MT4) Expert Adviser that allows you to combine various MetaTrader 4 Indicators for the purpose for opening a forex transaction.
+
+FX-Combiner will use the signals from the various indicators to produce a signal that will trigger an automated forex trade based on the predefined rules specified in the Expert Adviser settings.
+
+# Getting Started
+
 To get started, please see the [Setup Guide](Setup-Guide).
