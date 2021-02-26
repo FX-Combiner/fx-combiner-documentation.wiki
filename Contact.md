@@ -1,2 +1,2 @@
 ## Contact Details
-Telegram Community: [t.me/fxcombiner](https://t.me/fxcombiner)
+Telegram Community: [t.me/fxcombiner](http://t.me/fxcombiner)
