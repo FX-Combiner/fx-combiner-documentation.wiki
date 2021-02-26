@@ -1,4 +1,4 @@
-Welcome to the fx-combiner-documentation wiki!
+Welcome to the FX-Combiner wiki!
 
 # Introduction
 FX-Combiner is a [MetaTrader 4 (MT4)](https://www.metatrader4.com/) Expert Adviser that allows you to combine various MetaTrader 4 Indicators for the purpose for opening a forex transaction.
