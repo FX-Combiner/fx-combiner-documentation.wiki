@@ -7,7 +7,7 @@ Quickest manner to setup the FX combiner with minimal settings – steps highlig
 4. Right click on indicators / experts in MT4 Navigator section and click refresh. You should be able to now see your indicators and FX-Combiner under the indicators and experts section.
 5. Please note that only indicators with buy and sell buffers send signals for entry and exit. Therefore, only such indicators can be used in FX-Combiner.
 
-Section B. Steps to setup the FX-Combiner
+# Section B. Steps to setup the FX-Combiner
 1. Select TradeType as NormalTrade
 2. Enter a LotSize
 3. Enter your Take Profit (TP) and Stop Loss (SL) values using absolute values OR Average True Range (ATR)
