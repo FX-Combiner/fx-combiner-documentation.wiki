@@ -1,4 +1,4 @@
-Quickest manner to setup the FX combiner with minimal settings – steps highlighted in green
+Quickest manner to setup the FX combiner with minimal settings
 
 # Section A. Setup the EA and indicators on MT4:
 1. Click on File → Open Data Folder to access the folder where files need to be placed
