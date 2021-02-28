@@ -7,4 +7,4 @@ FX-Combiner will use the signals from the various indicators to produce a signal
 
 # Getting Started
 
-To get started, please see the [Setup Guide](FX-Combiner-Setup-Guide).
+To get started quickly, please see the [Setup Guide (Quick Version)](FX-Combiner-Setup-Guide-(Quick-Version)).
