@@ -48,10 +48,10 @@ this box.
    1. Indicator1 – Buy Buffer: default values – 0. Check your indicator for more information on what buffers are being returned by it
    1. Indicator1 – Sell Buffer: default values – 1. Check your indicator for more information on what buffers are being returned by it
    1. To check the buffer values in the indicator: Follow the below instructions:
-     1. Drag an indicator to a chart
-     1. Go to Colors tab on the indicator configuration window
-     1. Check the # column for the numeric values. Enter these values in the buffers section of the indicator setting
-     1. In case of more than 2 values, pick the ones that correspond to the signal colors printed on the chart
+      1. Drag an indicator to a chart
+      1. Go to Colors tab on the indicator configuration window
+      1. Check the # column for the numeric values. Enter these values in the buffers section of the indicator setting
+      1. In case of more than 2 values, pick the ones that correspond to the signal colors printed on the chart
    1. Indicator1 – Bar0 or Intrabar: Set this to True if you wish to enter a trade as soon as the signal is given by an indicator
    1. Indicator1 – Bar1: Set to true to enter a trade - 1 bar after the signal was given by the indicator
    1. Indicator1 – Bar2: Set to true to enter a trade - 2 bars after the signal was given by the indicator
