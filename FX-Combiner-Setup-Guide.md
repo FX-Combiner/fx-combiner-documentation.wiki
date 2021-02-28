@@ -17,10 +17,10 @@ Quickest manner to setup the FX combiner with minimal settings – steps highlig
 1. Enter a LotSize
 1. Enter your Take Profit (TP) and Stop Loss (SL) values using absolute values OR Average True Range (ATR):
    1. For absolute values: Enter Absolute values using fields Take Profit and Stop Loss
-1. For ATR values:
-   1. Enter PeriodATR (Number of bars for calculating average range – example: 14)
-   1. ATR Take Profit: Multiplier value – example: 10. This value is multiplied by range calculated by ATR. For example, user sets ATR TP to 10, PeriodATR to 14, last 14 bars have an average of 8 PIPS, your TP will be set to 8 * 10 = 80 Pips
-   1. ATR Stop Loss: Multiplier value similar to ATR Take Profit
+   1. For ATR values:
+      1. Enter PeriodATR (Number of bars for calculating average range – example: 14)
+      1. ATR Take Profit: Multiplier value – example: 10. This value is multiplied by range calculated by ATR. For example, user sets ATR TP to 10, PeriodATR to 14, last 14 bars have an average of 8 PIPS, your TP will be set to 8 * 10 = 80 Pips
+      1. ATR Stop Loss: Multiplier value similar to ATR Take Profit
 1. Enter Slippage: In case the bar moves too quickly, allows opening / closing trades within the entry point + - slippage value
 1. Enable Trailing Stop to trail the current price by n pips
    1. Set UseTrailingStop to true
@@ -30,9 +30,9 @@ Quickest manner to setup the FX combiner with minimal settings – steps highlig
    1. Example: Using the above values and entering a buy trade, if a trade hits 15 pips above price, it will move the SL to 5 pips (15-10) above entry price. Every time the price moves up, the SL will be moved by 1 pip. However if the price moves down, the trade will close at SL and make you a profit. Useful for catching large price movements instead of closing at a fixed TP.
 1. Enable Break Even settings to exit trades that momentarily going in your favor before reversing. This allows
 exiting such trades without making a loss
-  1. Settings similar to TrailingStop and use the same logic. However, the SL is not moved every time the price moves. For example, setting BreakEvenAfter to 8 and BreakEvenPips to 5 in a buy trade, will set a SL on the trade at 5 Pips above entry price as soon as the price has hit 8 pips above entry price.
+   1. Settings similar to TrailingStop and use the same logic. However, the SL is not moved every time the price moves. For example, setting BreakEvenAfter to 8 and BreakEvenPips to 5 in a buy trade, will set a SL on the trade at 5 Pips above entry price as soon as the price has hit 8 pips above entry price.
 1. Enable Hedging setting (Applies only if trade type is set to Hedging)
-  1. Coming Soon
+   1. Coming Soon
 1. Enable Risk Management
    1. Coming Soon
 1. Close Trades on weekend
